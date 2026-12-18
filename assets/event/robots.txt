@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin
+
+# Some secrets aren't hidden behind doors.
+# Sometimes, the robots already know.
+# SR7{R0B0TS_KN0W_T00_MUCH}
